@@ -4,7 +4,7 @@
 
 | 版本 | 构建日期 | Windows x64 | Linux amd64 | 发布位置 |
 | --- | --- | --- | --- | --- |
-| 1.33.85 | 2026-12-13 | ✅ | — | [v1.33.85](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.85) |
+| 1.33.85 | 2026-12-13 | ✅ | ✅ | [v1.33.85](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.85) |
 | 1.33.84 | 2026-12-12 | ✅ | — | [v1.33.84](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.84) |
 | 1.33.82 | 2026-12-11 | ✅ | — | [v1.33.82](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.82) |
 | 1.33.80 | 2026-12-11 | ✅ | — | [v1.33.80](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.80) |
@@ -34,4 +34,5 @@
 - **1.0.11、1.0.16** 的安装包已于 2026-11-26 从本仓库下架，不再提供下载。
 - **1.0.17** 的安装包已于 2026-11-26 从本仓库下架，不再提供下载。
 - 早期版本（1.0.1～1.0.15）仅作为版本沿革记录，本仓库不提供下载。
+- **1.33.85** 的 Linux amd64 安装包于 2026-12-14 补发，包含 X11 原生截图、内嵌 Node/Python 运行时按平台部署，以及更新检查按平台资产过滤。
 - 安装包的 SHA-256 校验值见 [`SHA256SUMS.txt`](SHA256SUMS.txt)。

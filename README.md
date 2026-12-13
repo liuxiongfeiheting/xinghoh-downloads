@@ -19,7 +19,7 @@ XINGHOH-BOT 是一款运行在本机的智能体工作台，也是一个 AI 桌�
 | 平台 | 版本 | 安装包 | 下载 |
 | --- | --- | --- | --- |
 | Windows 10/11 x64 | 1.33.85 | `XINGHOH-BOT_1.33.85_x64-setup.exe` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.85) |
-| Linux x86_64（Debian/Ubuntu） | 1.0.28 | `XINGHOH-BOT_1.0.28_amd64.deb` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.0.28) |
+| Linux x86_64（Debian/Ubuntu） | 1.33.85 | `XINGHOH-BOT_1.33.85_amd64.deb` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.85) |
 
 所有版本都在 [Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases) 页面，安装包的 SHA-256 校验值见 [`SHA256SUMS.txt`](SHA256SUMS.txt)。
 
@@ -28,7 +28,7 @@ XINGHOH-BOT 是一款运行在本机的智能体工作台，也是一个 AI 桌�
 **Linux（Debian / Ubuntu）**
 
 ```bash
-sudo apt install ./XINGHOH-BOT_1.0.28_amd64.deb
+sudo apt install ./XINGHOH-BOT_1.33.85_amd64.deb
 ```
 
 **Windows**
