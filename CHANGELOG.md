@@ -4,6 +4,7 @@
 
 | 版本 | 构建日期 | Windows x64 | Linux amd64 | 发布位置 |
 | --- | --- | --- | --- | --- |
+| 1.35.59 | 2026-12-27 | ✅ | — | [v1.35.59](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.59) |
 | 1.35.58 | 2026-12-27 | ✅ | — | [v1.35.58](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.58) |
 | 1.35.57 | 2026-12-27 | ✅ | — | [v1.35.57](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.57) |
 | 1.35.56 | 2026-12-27 | ✅ | — | [v1.35.56](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.56) |
