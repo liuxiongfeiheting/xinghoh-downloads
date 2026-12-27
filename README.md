@@ -12,32 +12,30 @@ XINGHOH-BOT 是一款运行在本机的智能体工作台，也是一个 AI 桌�
 
 ![XINGHOH-BOT 智能体协作](assets/screenshot-collab.png)
 
+
+如果 XINGHOH-BOT 对你有帮助，欢迎给本仓库点一个 ⭐ Star，让更多人发现它。
+
 ---
 
 ## 下载
 
 | 平台 | 版本 | 安装包 | 下载 |
 | --- | --- | --- | --- |
-| Windows 10/11 x64 | 1.33.92 | `XINGHOH-BOT_1.33.92_x64-setup.exe` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.92) |
-| Linux x86_64（Debian/Ubuntu） | 1.33.85 | `XINGHOH-BOT_1.33.85_amd64.deb` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.33.85) |
+| Windows 10/11 x64 | 1.35.56 | `XINGHOH-BOT_1.35.56_x64-setup.exe` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.56) |
+
+> 当前对外发布版本仅提供 Windows x64 安装包。
 
 所有版本都在 [Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases) 页面，安装包的 SHA-256 校验值见 [`SHA256SUMS.txt`](SHA256SUMS.txt)。
 
 ### 安装
 
-**Linux（Debian / Ubuntu）**
-
-```bash
-sudo apt install ./XINGHOH-BOT_1.33.85_amd64.deb
-```
-
 **Windows**
 
-双击 `XINGHOH-BOT_1.33.92_x64-setup.exe` 安装。首次运行如出现 SmartScreen 提示，请核对文件来源为我们仓库的 Releases 后再选择「仍要运行」。
+双击 `XINGHOH-BOT_1.35.56_x64-setup.exe` 安装。首次运行如出现 SmartScreen 提示，请核对文件来源为我们仓库的 Releases 后再选择「仍要运行」。
 
 ### 运行要求
 
-- Windows 10/11（64 位）或 Linux x86_64（Debian/Ubuntu 系）
+- Windows 10/11（64 位）
 - 约 2 GB 可用磁盘空间
 - 需要自备大模型 API Key（如 DeepSeek、小米 MiMo 等），密钥只保存在操作系统凭据库中，不写入明文数据库
 - 部分能力依赖本机已安装的 Node.js / Python 运行时，应用内提供一键安装入口
