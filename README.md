@@ -21,7 +21,7 @@ XINGHOH-BOT 是一款运行在本机的智能体工作台，也是一个 AI 桌�
 
 | 平台 | 版本 | 安装包 | 下载 |
 | --- | --- | --- | --- |
-| Windows 10/11 x64 | 1.35.64 | `XINGHOH-BOT_1.35.64_x64-setup.exe` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.64) |
+| Windows 10/11 x64 | 1.35.65 | `XINGHOH-BOT_1.35.65_x64-setup.exe` | [前往 Releases](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.65) |
 
 > 当前对外发布版本仅提供 Windows x64 安装包。
 
@@ -31,7 +31,7 @@ XINGHOH-BOT 是一款运行在本机的智能体工作台，也是一个 AI 桌�
 
 **Windows**
 
-双击 `XINGHOH-BOT_1.35.64_x64-setup.exe` 安装。首次运行如出现 SmartScreen 提示，请核对文件来源为我们仓库的 Releases 后再选择「仍要运行」。
+双击 `XINGHOH-BOT_1.35.65_x64-setup.exe` 安装。首次运行如出现 SmartScreen 提示，请核对文件来源为我们仓库的 Releases 后再选择「仍要运行」。
 
 ### 运行要求
 
