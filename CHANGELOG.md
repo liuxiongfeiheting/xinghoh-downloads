@@ -4,6 +4,7 @@
 
 | 版本 | 构建日期 | Windows x64 | Linux amd64 | 发布位置 |
 | --- | --- | --- | --- | --- |
+| 1.35.70 | 2026-12-31 | ✅ | 修复 Windows 安装器覆盖安装时暂存与替换主程序失败的问题 | [v1.35.70](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.70) |
 | 1.35.69 | 2026-12-31 | ✅ | — | [v1.35.69](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.69) |
 | 1.35.67 | 2026-12-30 | ✅ | — | [v1.35.67](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.67) |
 | 1.35.65 | 2026-12-29 | ✅ | — | [v1.35.65](https://github.com/liuxiongfeiheting/xinghoh-downloads/releases/tag/v1.35.65) |
